@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MÉTODO SHEIKS</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: "Courier New", monospace;
+      color: #fff;
+      text-align: center;
+    }
+
+    /* Canvas do efeito Matrix */
+    canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: -2;
+    }
+
+    /* Caveira central */
+    #skull {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      opacity: 0.1;
+      width: 300px;
+      z-index: -1;
+    }
+
+    /* Conteúdo */
+    #timer {
+      font-size: 2em;
+      color: #ff5555;
+      margin-top: 40px;
+      font-weight: bold;
+      text-shadow: 0px 0px 10px #ff0000;
+    }
+    h1 {
+      margin-top: 20px;
+      font-size: 2.5em;
+      color: #00ff99;
+      text-shadow: 0px 0px 15px #00ff99;
+    }
+    .desc {
+      margin-top: 15px;
+      font-size: 1.1em;
+      color: #ffcc00;
+      font-weight: bold;
+      text-shadow: 0px 0px 10px #000;
+    }
+    .button {
+      display: inline-block;
+      background: #00ff99;
+      color: #000;
+      padding: 15px 35px;
+      margin-top: 40px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.2em;
+      transition: 0.3s;
+      cursor: pointer;
+      box-shadow: 0px 0px 20px #00ff99;
+    }
+    .button:hover {
+      background: #00cc77;
+      box-shadow: 0px 0px 30px #00cc77;
+    }
+    .lock {
+      display: inline-block;
+      margin-right: 10px;
+      transition: transform 0.3s ease;
+    }
+    .unlock {
+      transform: rotate(-20deg) translateY(-5px);
+      color: #ffcc00;
+    }
+    footer {
+      margin-top: 100px;
+      font-size: 0.9em;
+      color: #aaa;
+      text-shadow: 0px 0px 5px #000;
+    }
+    footer a {
+      color: #00ff99;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Canvas para efeito Matrix -->
+  <canvas id="matrix"></canvas>
+
+  <!-- Caveira central -->
+  <img id="skull" src="https://i.ibb.co/5Y1BrxH/hacker-skull.jp
